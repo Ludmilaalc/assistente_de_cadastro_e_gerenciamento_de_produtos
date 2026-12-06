@@ -1,22 +1,22 @@
-🤖 # Assistente de Cadastro e Gerenciamento de Produtos
+# 🤖 Assistente de Cadastro e Gerenciamento de Produtos
 
-📌 ## Sobre o projeto
+## 📌 Sobre o projeto
 
 Este projeto consiste no desenvolvimento de um agente de Inteligência Artificial para cadastro e gerenciamento de produtos em um banco de dados, utilizando automação com n8n, modelo Gemini e Supabase.
 
 O assistente permite que o usuário interaja por meio de um chat em linguagem natural para realizar operações de gerenciamento de produtos de forma prática e intuitiva.
 
-🎯 ## Objetivo
+## 🎯 Objetivo
 
 Desenvolver um agente inteligente capaz de executar operações CRUD (Create, Read, Update e Delete), integrando ferramentas de automação e banco de dados.
 
-⚙️ ### Tecnologias utilizadas
+### ⚙️ Tecnologias utilizadas
 
 * n8n: criação e orquestração do workflow de automação.
 * Google Gemini: modelo de Inteligência Artificial responsável pela interpretação das solicitações dos usuários.
 * Supabase: banco de dados utilizado para armazenar e gerenciar os produtos.
 
-🚀 ### Funcionalidades
+### 🚀 Funcionalidades
 
 O agente oferece quatro operações principais:
 
@@ -25,7 +25,7 @@ O agente oferece quatro operações principais:
 * Update (Atualizar): atualização das informações de produtos existentes.
 * Delete (Excluir): exclusão de produtos mediante confirmação do usuário.
 
-🗄️ ### Estrutura dos dados
+### 🗄️ Estrutura dos dados
 
 A tabela produtos, no Supabase, utiliza os seguintes campos:
 
@@ -37,7 +37,7 @@ preco	numeric
 ean	text
 estoque	integer
 
-🔄 ### Funcionamento do workflow
+### 🔄 Funcionamento do workflow
 
 1. O usuário envia uma solicitação pelo chat.
 2. O Chat Trigger recebe a mensagem.
@@ -48,7 +48,7 @@ estoque	integer
 
 O workflow utiliza memória simples para manter o contexto da interação.
 
-💬 ## Teste o agente
+## 💬 Teste o agente
 
 Acesse o chat público e experimente as funcionalidades do assistente:
 
@@ -61,7 +61,7 @@ Sugestões de testes:
 * Atualize o preço ou a quantidade em estoque.
 * Solicite a exclusão de um produto e confirme a operação.
 
-📁 ### Arquivo do projeto
+## 📁 Arquivo do projeto
 
 O repositório contém o arquivo JSON exportado do workflow do n8n:
 
