@@ -54,7 +54,7 @@ Acesse o chat público e experimente as funcionalidades do assistente:
 
 👉 [Acessar o chat e testar o agente](https://ludmilaalcarvalho.app.n8n.cloud/webhook/ea9d8ea5-bbd2-4550-a7f2-b9de4a5a34b3/chat)
 
-** Sugestões de testes:**
+* Sugestões de testes:*
 
 * Cadastre um novo produto.
 * Consulte um produto pelo ID.
