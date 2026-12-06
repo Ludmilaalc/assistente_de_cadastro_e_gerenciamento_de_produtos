@@ -52,8 +52,7 @@ O workflow utiliza memória simples para manter o contexto da interação.
 
 Acesse o chat público e experimente as funcionalidades do assistente:
 
-CLIQUE AQUI PARA TESTAR O AGENTE --> https://ludmilaalcarvalho.app.n8n.cloud/webhook/ea9d8ea5-bbd2-4550-a7f2-b9de4a5a34b3/chat
-
+[Acessar o chat e testar o agente]([SEU_LINK](https://ludmilaalcarvalho.app.n8n.cloud/webhook/ea9d8ea5-bbd2-4550-a7f2-b9de4a5a34b3/chat)
 Sugestões de testes:
 
 * Cadastre um novo produto.
